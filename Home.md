@@ -1,0 +1,10 @@
+# Ridhvl (Reboot's In-Depth High Velocity Library)
+Welcome to Ridhvl. The goal of this library is to provide easily accessible shortcuts and templates designed to maximize game development speed. Geared towards jams, Ridhvl adds a series of optional utilities dedicated solely to getting line counts down. 
+
+Ridhvl makes use of and thus depends on [Lwjgl 2](http://legacy.lwjgl.org/) and [slick-util](http://slick.ninjacave.com/).
+
+<p align="center">
+  <img src="https://www.dropbox.com/s/dwnrte0b9bpzqf5/Icon.png?raw=1" alt="Ridhvl Logo"/>
+</p>
+
+As stated above, everything in Ridhvl is optional. This wiki will be divided into multiple segments describing how each utility has the ability to function apart from the rest of the library. At the end there will be examples that illustrate various combinations of said utilities.
