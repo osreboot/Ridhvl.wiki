@@ -8,3 +8,9 @@ Ridhvl makes use of and thus depends on [Lwjgl 2](http://legacy.lwjgl.org/) and 
 </p>
 
 As stated above, everything in Ridhvl is optional. This wiki will be divided into multiple segments describing how each utility has the ability to function apart from the rest of the library. At the end there will be examples that illustrate various combinations of said utilities.
+
+***
+
+***
+### Helpful Pages
+[Issue Conventions](https://github.com/osreboot/Ridhvl/wiki/Issue-Conventions)
