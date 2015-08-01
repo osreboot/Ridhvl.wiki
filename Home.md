@@ -7,19 +7,23 @@ Ridhvl makes use of and thus depends on [Lwjgl 2](http://legacy.lwjgl.org/) and 
   <img src="https://www.dropbox.com/s/dwnrte0b9bpzqf5/Icon.png?raw=1" alt="Ridhvl Logo"/>
 </p>
 
-As stated above, everything in Ridhvl is optional. This wiki will be divided into multiple segments describing how each utility has the ability to function apart from the rest of the library. At the end there will be examples that illustrate various combinations of said utilities.
+As stated above, everything in Ridhvl is optional. This wiki will be divided into multiple segments that describe each utility in depth and provide example code as well as usage conventions. At the end there will be additional examples that illustrate various combinations and functions of said utilities.
 
 ***
 
-### 1. HvlTimer
-### 2. HvlTemplate
-### 3. HvlPainter2D
-### 4. HvlContentLoader
-### 5. HvlInput
-### 6. HvlFontPainter2D
-### 7. HvlTileMap & HvlCamera
-### 8. HvlMenu & HvlComponent
-### 9. HvlRenderFrame & HvlShader
+**1. HvlTimer**
+An abstract class that manages the timing of an update loop by providing a delta argument to account for frame lag/time since last update. Supports time dilation and keeps track of the total time since start.
+
+**2. HvlTemplate**
+An abstract class that provides a framework for combining an HvlTimer instance with background functions and processes used by other Ridhvl utilities. The most basic framework for creating a complete game powered by Ridhvl.
+
+3. HvlPainter2D
+4. HvlContentLoader
+5. HvlInput
+6. HvlFontPainter2D
+7. HvlTileMap & HvlCamera
+8. HvlMenu & HvlComponent
+9. HvlRenderFrame & HvlShader
 
 ***
 
