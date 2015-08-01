@@ -40,5 +40,16 @@ A system for drawing directly to textures (can be useful for resizing and croppi
 
 ***
 
+## Usage Tutorials
+
+***
+
+## Games Made with Ridhvl
+* [Audiovisual Extermination](https://github.com/AdamuKaapan/MiniLD60)
+* -_OUTDATED_- [.saturate](https://github.com/AdamuKaapan/SwapShopGameJam)
+* -_OUTDATED_- [Corrugated Fidelity](https://github.com/osreboot/Corrugated-Fidelity)
+
+***
+
 ## Helpful Pages
 [Issue Conventions](https://github.com/osreboot/Ridhvl/wiki/Issue-Conventions)
