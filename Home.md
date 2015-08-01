@@ -11,7 +11,7 @@ As stated above, everything in Ridhvl is optional. This wiki will be divided int
 
 ***
 
-## Module Documentation
+## Documentation
 
 #### 1. HvlTimer
 An abstract class that manages the timing of an update loop by providing a delta argument to account for frame lag/time since last update. Supports time dilation and keeps track of the total time since start.
