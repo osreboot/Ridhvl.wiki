@@ -42,7 +42,7 @@ A system for drawing directly to textures (can be useful for resizing and croppi
 
 ***
 
-## Usage Tutorials
+## Example Tutorials
 
 ***
 
