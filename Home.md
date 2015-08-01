@@ -11,19 +11,19 @@ As stated above, everything in Ridhvl is optional. This wiki will be divided int
 
 ***
 
-**1. HvlTimer**
+#### 1. HvlTimer
 An abstract class that manages the timing of an update loop by providing a delta argument to account for frame lag/time since last update. Supports time dilation and keeps track of the total time since start.
 
-**2. HvlTemplate**
+#### 2. HvlTemplate
 An abstract class that provides a framework for combining an HvlTimer instance with background functions and processes used by other Ridhvl utilities. The most basic framework for creating a complete game powered by Ridhvl.
 
-3. HvlPainter2D
-4. HvlContentLoader
-5. HvlInput
-6. HvlFontPainter2D
-7. HvlTileMap & HvlCamera
-8. HvlMenu & HvlComponent
-9. HvlRenderFrame & HvlShader
+#### 3. HvlPainter2D
+#### 4. HvlContentLoader
+#### 5. HvlInput
+#### 6. HvlFontPainter2D
+#### 7. HvlTileMap & HvlCamera
+#### 8. HvlMenu & HvlComponent
+#### 9. HvlRenderFrame & HvlShader
 
 ***
 
