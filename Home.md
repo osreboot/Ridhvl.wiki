@@ -11,7 +11,7 @@ As stated above, everything in Ridhvl is optional. This wiki will be divided int
 
 ***
 
-## Documentation
+## Documentation [OUTDATED]
 
 #### 1. HvlTimer
 An abstract class that manages the timing of an update loop by providing a delta argument to account for frame lag/time since last update. Supports time dilation and keeps track of the total time since start.
@@ -47,7 +47,8 @@ A system for drawing directly to textures (can be useful for resizing and croppi
 ***
 
 ## Games Made with Ridhvl
-* [Audiovisual Extermination](https://github.com/AdamuKaapan/MiniLD60)
+* -_OUTDATED_- [Tenebrous Expanse](https://github.com/AdamuKaapan/LD33)
+* -_OUTDATED_- [Audiovisual Extermination](https://github.com/AdamuKaapan/MiniLD60)
 * -_OUTDATED_- [.saturate](https://github.com/AdamuKaapan/SwapShopGameJam)
 * -_OUTDATED_- [Corrugated Fidelity](https://github.com/osreboot/Corrugated-Fidelity)
 
