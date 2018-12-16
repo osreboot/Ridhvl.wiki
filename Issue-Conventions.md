@@ -1,7 +1,4 @@
 # Ridhvl GitHub Issue Conventions
-Improperly labeling issues will result in a (short term) correction and potentially a (long term) ban.
-
-***
 
 The following labels aid in the function of the issue system as a todo list:
 * _feature request_ = a large-scale addition to the library
